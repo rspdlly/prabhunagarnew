@@ -1,0 +1,67 @@
+/* You can add global styles to this file, and also import other style files */
+body {
+    font-family: 'Gurajada', sans-serif;
+}
+
+html[lang="en"] body,
+html[lang="en"] body * {
+    font-family: 'Noto Sans', Arial, sans-serif !important;
+    font-variant-numeric: lining-nums tabular-nums;
+}
+
+html[lang="hi"] {
+    font-size: 15px;
+}
+
+html[lang="hi"] body,
+html[lang="hi"] body * {
+    font-family: 'Noto Sans Devanagari', 'Noto Sans', sans-serif !important;
+    font-variant-numeric: lining-nums tabular-nums;
+}
+
+html[lang="hi"] p,
+html[lang="hi"] td,
+html[lang="hi"] th,
+html[lang="hi"] label,
+html[lang="hi"] button,
+html[lang="hi"] input,
+html[lang="hi"] textarea {
+    line-height: 1.65;
+    letter-spacing: normal;
+    word-spacing: normal;
+}
+
+.subheading {
+    font-weight: bold;
+    font-style: italic;  /* Changed from oblique */
+    font-size: 3.0rem;  /* Better scaling */
+    color: rgb(217, 26, 26);
+}
+
+.content_heading {
+    color: brown;
+    font-weight: bold;
+    font-size: 2.0rem;
+}
+
+.heading {
+    color: rgb(75, 42, 165);
+    font-weight: bolder;
+    font-size: 1.5rem;
+}
+
+.content {
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1.6; /* Improves readability */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .heading {
+        font-size: 2rem;
+    }
+    .content {
+        font-size: 1.5rem;
+    }
+}

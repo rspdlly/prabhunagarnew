@@ -1,0 +1,88 @@
+<header class="site-header" appTranslate>
+    <div class="brand-bar">
+        <a class="brand-mark" routerLink="/" aria-label="Home">
+            <img src="assets/sriguru_image.jpeg" alt="Sri Manik Prabhu">
+        </a>
+        <div class="brand-copy">
+            <p class="brand-tagline">చతుర్థ దత్తావతారం</p>
+            <h1>శ్రీ సద్గురు మాణిక్ ప్రభు మందిరం</h1>
+            <p>ప్రభునగర్ (నవాబ్ పేట్)</p>
+        </div>
+        <div class="brand-temple" aria-label="Prabhunagar Mandir">
+            <img src="assets/prabhunagar_mandir_temple.jpeg" alt="Prabhunagar Mandir">
+        </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="site-nav-content">
+            <div class="site-nav-links">
+                <a class="home-nav-link"
+                   routerLink="/"
+                   routerLinkActive="active"
+                   [routerLinkActiveOptions]="{ exact: true }"
+                   aria-label="Home"
+                   title="Home"
+                   (click)="scrollToPage()">
+                    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path d="M12 3 2 12h3v9h6v-6h2v6h6v-9h3L12 3z" fill="currentColor"></path>
+                    </svg>
+                </a>
+                <a routerLink="/about" routerLinkActive="active" (click)="scrollToPage()">ప్రభునగర్</a>
+                <a routerLink="/prabhuparampara" routerLinkActive="active" (click)="scrollToPage()">శ్రీ మాణిక్ ప్రభు భక్త పరంపర</a>
+                <a routerLink="/utsavas" routerLinkActive="active" (click)="scrollToPage()">ఉత్సవములు</a>
+                <a routerLink="/bhajanalu" routerLinkActive="active" (click)="scrollToPage()">భజనలు</a>
+                <a routerLink="/sevalu" routerLinkActive="active" (click)="scrollToPage()">సేవలు</a>
+            </div>
+            <div class="language-switcher">
+                <label for="language-select">భాష</label>
+                <select id="language-select"
+                        [value]="currentLanguage"
+                        (change)="changeLanguage($event)">
+                    <option value="te">తెలుగు</option>
+                    <option value="en">English</option>
+                    <option value="hi">हिन्दी</option>
+                </select>
+            </div>
+        </div>
+    </nav>
+
+    <section class="announcement-strip" aria-label="Upcoming temple event">
+        <div class="announcement-track">
+            <span>శ్రీ మాణిక్ ప్రభు జయంతి (దత్త జయంతి) ఉత్సవాలు — 20వ డిసెంబర్ నుండి 24వ డిసెంబర్ 2026 వరకు</span>
+            <span aria-hidden="true">శ్రీ మాణిక్ ప్రభు జయంతి (దత్త జయంతి)ఉత్సవాలు — 20వ డిసెంబర్ నుండి 24వ డిసెంబర్ 2026 వరకు</span>
+        </div>
+    </section>
+
+    <section class="header-carousel"
+             role="region"
+             aria-label="Temple photos"
+             (mouseenter)="pauseCarousel()"
+             (mouseleave)="resumeCarousel()"
+             (focusin)="pauseCarousel()"
+             (focusout)="resumeCarousel()">
+        <div class="header-carousel-track" [style.transform]="'translateX(-' + activeSlide * 100 + '%)'">
+            <div class="header-carousel-slide"
+                 *ngFor="let photo of photos; let i = index"
+                 [attr.aria-hidden]="i !== activeSlide">
+                <img class="header-carousel-backdrop" [src]="photo.src" alt="">
+                <img class="header-carousel-image" [src]="photo.src" [alt]="photo.alt">
+            </div>
+        </div>
+        <button class="carousel-control carousel-control-previous"
+                type="button"
+                aria-label="Previous photo"
+                (click)="showPrevious()">&#8249;</button>
+        <button class="carousel-control carousel-control-next"
+                type="button"
+                aria-label="Next photo"
+                (click)="showNext()">&#8250;</button>
+        <div class="carousel-indicators">
+            <button *ngFor="let photo of photos; let i = index"
+                    type="button"
+                    [class.active]="i === activeSlide"
+                    [attr.aria-label]="'Show photo ' + (i + 1)"
+                    [attr.aria-current]="i === activeSlide ? 'true' : null"
+                    (click)="showSlide(i)"></button>
+        </div>
+    </section>
+</header>

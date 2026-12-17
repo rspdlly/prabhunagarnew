@@ -1,0 +1,63 @@
+:host {
+  display: block;
+  font-family: 'Gurajada', 'Noto Sans Telugu', sans-serif;
+}
+
+.footer {
+  clear: both;
+  padding: 15px;
+  background: linear-gradient(rgba(235, 101, 17, 0.905), rgb(171, 95, 41));
+  color: #fff;
+  overflow: hidden;
+}
+
+.footer-marquee {
+  width: 100%;
+  overflow: hidden;
+}
+
+.footer-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: footer-scroll 30s linear infinite;
+}
+
+.footer-marquee:hover .footer-marquee-track {
+  animation-play-state: paused;
+}
+
+.footer-chant {
+  flex: 0 0 auto;
+  margin: 0;
+  padding-right: 2rem;
+  color: #fff;
+  font-size: clamp(1.2rem, 2.4vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+  text-shadow: 0 2px 4px rgba(55, 25, 10, 0.75);
+}
+
+@keyframes footer-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-marquee-track {
+    width: 100%;
+    justify-content: center;
+    animation: none;
+  }
+
+  .footer-chant {
+    flex: 0 1 auto;
+    padding-right: 0;
+    white-space: normal;
+  }
+
+  .footer-chant[aria-hidden="true"] {
+    display: none;
+  }
+}

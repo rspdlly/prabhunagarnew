@@ -1,0 +1,140 @@
+:host {
+  display: block;
+  font-family: 'Gurajada', 'Noto Sans Telugu', sans-serif;
+}
+
+.home-page {
+  padding: clamp(2rem, 5vw, 4rem) 1rem;
+  background:
+    radial-gradient(ellipse at top, rgba(255, 242, 218, 0.9), transparent 68%),
+    #fffaf3;
+}
+
+.mahamantra-section {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section-heading {
+  margin-bottom: clamp(1.5rem, 4vw, 2.5rem);
+  text-align: center;
+}
+
+.section-kicker {
+  margin: 0 0 0.15rem;
+  color: #a94321;
+  font-size: clamp(1.2rem, 2.4vw, 1.5rem);
+  font-weight: 700;
+}
+
+.section-heading h2 {
+  margin: 0;
+  color: #7d321d;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.heading-rule {
+  display: block;
+  width: 76px;
+  height: 4px;
+  margin: 0.8rem auto 0;
+  border-radius: 4px;
+  background: #d7aa57;
+}
+
+.mantra-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(1rem, 2.5vw, 2rem);
+}
+
+.mantra-card {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0.8rem;
+  border: 1px solid #ead8c2;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 10px 28px rgba(89, 49, 22, 0.11);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+}
+
+.mantra-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 34px rgba(89, 49, 22, 0.17);
+}
+
+.image-frame {
+  display: grid;
+  aspect-ratio: 4 / 5;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #fffaf3;
+}
+
+.image-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.prabhu-image img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.mantra-image {
+  aspect-ratio: auto;
+  padding: 0.75rem;
+}
+
+.mantra-image img {
+  height: auto;
+  object-fit: contain;
+}
+
+.mantra-card figcaption {
+  padding: 0.75rem 0.25rem 0.2rem;
+  color: #7d321d;
+  font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+}
+
+#mahamantram {
+  display: none;
+}
+
+@media (max-width: 850px) {
+  .mantra-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 575.98px) {
+  .home-page {
+    padding: 2rem 1rem;
+  }
+
+  .mantra-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .mantra-card {
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mantra-card {
+    transition: none;
+  }
+}
