@@ -24,9 +24,10 @@ interface Comment {
 }
 
 @Component({
-  selector: 'app-sevalu',
-  templateUrl: './sevalu.component.html',
-  styleUrls: ['./sevalu.component.css']
+    selector: 'app-sevalu',
+    templateUrl: './sevalu.component.html',
+    styleUrls: ['./sevalu.component.css'],
+    standalone: false
 })
 export class SevaluComponent implements OnInit, OnDestroy {
   comments: Comment[] = [];
