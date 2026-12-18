@@ -420,7 +420,7 @@
                                 <textarea class="form-control fs-5" placeholder="మీ అభిప్రాయం" [(ngModel)]="newComment.text" name="text" rows="2" required></textarea>
                             </div>
                             <button type="submit" class="btn btn-success fs-5 fw-bold" [disabled]="!newComment.name.trim() || !newComment.text.trim() || isSubmitting">
-                                {{ isSubmitting ? 'జోడిస్తున్నాము...' : 'అభిప్రాయం జోడించండి' }}
+                                {{ submitCommentLabel }}
                             </button>
                         </form>
                         <div *ngIf="commentError" class="alert alert-danger mt-3" role="alert">

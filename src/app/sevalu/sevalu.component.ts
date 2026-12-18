@@ -15,6 +15,7 @@ import {
   Unsubscribe
 } from 'firebase/firestore';
 import { firebaseConfig } from '../../firebase-config';
+import { LanguageService } from '../language.service';
 
 interface Comment {
   id: string;
@@ -42,9 +43,25 @@ export class SevaluComponent implements OnInit, OnDestroy {
   private readonly firestore: Firestore;
   private unsubscribeComments?: Unsubscribe;
 
-  constructor() {
+  constructor(readonly languageService: LanguageService) {
     const app = initializeApp(firebaseConfig);
     this.firestore = getFirestore(app);
+  }
+
+  get submitCommentLabel(): string {
+    if (this.isSubmitting) {
+      return this.languageService.currentLanguage === 'en'
+        ? 'Submitting...'
+        : this.languageService.currentLanguage === 'hi'
+          ? 'टिप्पणी भेज रहे हैं...'
+          : 'జోడిస్తున్నాము...';
+    }
+
+    return this.languageService.currentLanguage === 'en'
+      ? 'Submit Comment'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'टिप्पणी भेजें'
+        : 'అభిప్రాయం జోడించండి';
   }
 
   ngOnInit(): void {
