@@ -29,7 +29,8 @@ export class TranslationService {
     const partCounts = new Map<number, number>();
 
     texts.forEach((text, index) => {
-      const manualTranslation = translations[text.trim()]?.[language];
+      const normalizedText = text.replace(/\s+/g, ' ').trim();
+      const manualTranslation = translations[normalizedText]?.[language];
       if (manualTranslation !== undefined) {
         result[index] = manualTranslation;
         return;
