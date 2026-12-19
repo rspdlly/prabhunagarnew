@@ -10,15 +10,17 @@ export class HomeComponent {
   ngAfterViewInit() {
     const audio: HTMLAudioElement | null = document.getElementById('mahamantram') as HTMLAudioElement;
     if (audio) {
-      audio.play().catch(() => {
-        const playAudio = () => {
-          audio.play();
-          window.removeEventListener('click', playAudio);
-          window.removeEventListener('keydown', playAudio);
-        };
-        window.addEventListener('click', playAudio);
-        window.addEventListener('keydown', playAudio);
-      });
+      void audio.play().catch(() => undefined);
+
+      const enableSound = () => {
+        audio.muted = false;
+        void audio.play().catch(() => undefined);
+        window.removeEventListener('pointerdown', enableSound);
+        window.removeEventListener('keydown', enableSound);
+      };
+
+      window.addEventListener('pointerdown', enableSound, { once: true });
+      window.addEventListener('keydown', enableSound, { once: true });
     }
   }
 }
