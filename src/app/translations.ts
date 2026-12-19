@@ -159,10 +159,25 @@ export const translations: Record<string, Record<AppLanguage, string>> = {
     en: 'Karthika Month',
     hi: 'कार्तिक मास'
   },
+  'మాల ధారణ ఉత్సవం ను కార్తీక మాసం లో శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం కు 21 రోజుల ముందు నిర్వహిస్తారు.': {
+    te: 'మాల ధారణ ఉత్సవం ను కార్తీక మాసం లో శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం కు 21 రోజుల ముందు నిర్వహిస్తారు.',
+    en: 'The Mala Dharana Utsavam is performed during the holy month of Kartika, 21 days before Sri Manik Prabhu Jayanti.',
+    hi: 'माला धारण उत्सव कार्तिक मास के पवित्र माह में श्री माणिक प्रभु जयंती से 21 दिन पहले मनाया जाता है।'
+  },
   'శ్రీ మనోహర్ మాణిక్ ప్రభు పుణ్య తిథి (దిండి)': {
     te: 'శ్రీ మనోహర్ మాణిక్ ప్రభు పుణ్య తిథి (దిండి)',
     en: 'Sri Manohar Manik Prabhu Punya Tithi (Dindi)',
     hi: 'श्री मनोहर माणिक प्रभु पुण्य तिथि (डिंडी)'
+  },
+  'శ్రీ మనోహర్ మాణిక్ ప్రభు పుణ్య తిథి (దిండి ) ఉత్సవం ప్రభు నగర్ లో ఆశ్వయుజ బహుళ సప్తమి నాడు జరుపుతారు. దిండి ఉత్సవం కన్నుల పండుగగా జరుగుతుంది. ఈ ఉత్సవం రాత్రి సమయమున జరుగుతుంది.': {
+    te: 'శ్రీ మనోహర్ మాణిక్ ప్రభు పుణ్య తిథి (దిండి ) ఉత్సవం ప్రభు నగర్ లో ఆశ్వయుజ బహుళ సప్తమి నాడు జరుపుతారు. దిండి ఉత్సవం కన్నుల పండుగగా జరుగుతుంది. ఈ ఉత్సవం రాత్రి సమయమున జరుగుతుంది.',
+    en: 'The Sri Manohar Manik Prabhu Punya Tithi (Dindi) Utsavam is celebrated with great devotion at Prabhu Nagar on Ashwayuja Bahula Saptami. This special festival takes place at night and is filled with devotional activities.',
+    hi: 'श्री मनोहर माणिक प्रभु पुण्य तिथि (डिंडी) उत्सव प्रभु नगर में आश्विन बहुल सप्तमी के दिन अत्यंत भक्ति भाव से मनाया जाता है। यह विशेष उत्सव रात्रि में आयोजित होता है और इसमें भक्तिपूर्ण गतिविधियाँ होती हैं।'
+  },
+  'శ్రీ మహారాజ్ గారికి ప్రతి ఇంటి ముందు పాదపూజ చేస్తారు. దిండి పదములు గానం చేస్తూ ఉత్సవం జరుగుతుంది. మరునాడు ఉదయం శ్రీ మహారాజ్ గారి మహాప్రసాదం తో ఉత్సవము ముగుస్తుంది.': {
+    te: 'శ్రీ మహారాజ్ గారికి ప్రతి ఇంటి ముందు పాదపూజ చేస్తారు. దిండి పదములు గానం చేస్తూ ఉత్సవం జరుగుతుంది. మరునాడు ఉదయం శ్రీ మహారాజ్ గారి మహాప్రసాదం తో ఉత్సవము ముగుస్తుంది.',
+    en: 'As part of the celebrations, devotees perform Pada Pooja to Sri Maharaj in front of every household. Traditional Dindi devotional songs are sung throughout the village, creating an atmosphere of deep devotion and spiritual joy. The following morning, the celebrations conclude with the distribution of Sri Maharaj’s Maha Prasadam to all devotees.',
+    hi: 'उत्सव के अंतर्गत भक्त प्रत्येक घर के सामने श्री महाराज की पाद पूजा करते हैं। पूरे गाँव में पारंपरिक डिंडी भक्ति गीत गाए जाते हैं, जिससे गहरी भक्ति और आध्यात्मिक आनंद का वातावरण बनता है। अगले दिन प्रातः श्री महाराज का महाप्रसाद सभी भक्तों में बाँटकर उत्सव का समापन किया जाता है।'
   },
   'ఆశ్వయుజ బహుళ సప్తమి': {
     te: 'ఆశ్వయుజ బహుళ సప్తమి',
@@ -173,6 +188,26 @@ export const translations: Record<string, Record<AppLanguage, string>> = {
     te: 'శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం',
     en: 'Sri Manik Prabhu Jayanti Festival',
     hi: 'श्री माणिक प्रभु जयंती उत्सव'
+  },
+  'శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం 5 నుంచి 6 రోజులు జరుగుతుంది. మార్గశిర శుద్ధ ఏకాదశి నాడు ఆరంభము అవుతుంది మరియు మార్గశిర బహుళ పాడ్యమి నాడు దర్బార్ తో ఉత్సవం ముగుస్తుంది. ప్రతి రోజు మహన్యాసపూర్వక రుద్రాభిషేకం, మహామంగళ హారతి, మహాప్రసాద వితరణ జరుగుతాయి.': {
+    te: 'శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం 5 నుంచి 6 రోజులు జరుగుతుంది. మార్గశిర శుద్ధ ఏకాదశి నాడు ఆరంభము అవుతుంది మరియు మార్గశిర బహుళ పాడ్యమి నాడు దర్బార్ తో ఉత్సవం ముగుస్తుంది. ప్రతి రోజు మహన్యాసపూర్వక రుద్రాభిషేకం, మహామంగళ హారతి, మహాప్రసాద వితరణ జరుగుతాయి.',
+    en: 'The Sri Manik Prabhu Jayanti celebrations extend over five to six days, beginning on Margashira Shuddha Ekadashi and concluding with the Darbar on Margashira Bahula Padyami. Every day, the celebrations include Maha Nyasa Purvaka Rudrabhishekam, Maha Mangala Harathi and the distribution of Maha Prasadam to devotees.',
+    hi: 'श्री माणिक प्रभु जयंती उत्सव पाँच से छह दिनों तक चलता है। यह मार्गशीर्ष शुद्ध एकादशी से आरंभ होता है और मार्गशीर्ष बहुल प्रतिपदा को दरबार के साथ समाप्त होता है। प्रतिदिन महा न्यासपूर्वक रुद्राभिषेक, महा मंगलारति और भक्तों को महाप्रसाद वितरण होता है।'
+  },
+  'శ్రీ మాణిక్ ప్రభు పుణ్య తిథి ఉత్సవం ను మార్గశిర శుద్ధ ఏకాదశి నాడు జరుపుతారు.': {
+    te: 'శ్రీ మాణిక్ ప్రభు పుణ్య తిథి ఉత్సవం ను మార్గశిర శుద్ధ ఏకాదశి నాడు జరుపుతారు.',
+    en: 'The Sri Manik Prabhu Punya Tithi is commemorated on Margashira Shuddha Ekadashi with devotion and reverence.',
+    hi: 'श्री माणिक प्रभु पुण्य तिथि मार्गशीर्ष शुद्ध एकादशी को भक्ति और श्रद्धा के साथ मनाई जाती है।'
+  },
+  'శ్రీ మాణిక్ ప్రభు జయంతి మరియు దత్త జయంతి ఉత్సవం ను మార్గశిర పౌర్ణమి నాడు జరుపుతారు. ప్రభు నగర్ లో హనుమాన్ పల్లకి ఊరేగింపు చేస్తారు. ఉట్టి ఉత్సవం జరుగుతుంది.': {
+    te: 'శ్రీ మాణిక్ ప్రభు జయంతి మరియు దత్త జయంతి ఉత్సవం ను మార్గశిర పౌర్ణమి నాడు జరుపుతారు. ప్రభు నగర్ లో హనుమాన్ పల్లకి ఊరేగింపు చేస్తారు. ఉట్టి ఉత్సవం జరుగుతుంది.',
+    en: 'Sri Manik Prabhu Jayanti and Datta Jayanti are celebrated on Margashira Purnima. At Prabhu Nagar, the celebrations include a grand Hanuman Pallaki Utsavam and the traditional Utti Utsavam, bringing devotees together in a joyful and devotional atmosphere.',
+    hi: 'श्री माणिक प्रभु जयंती और दत्त जयंती मार्गशीर्ष पूर्णिमा को मनाई जाती हैं। प्रभु नगर में भव्य हनुमान पालकी उत्सव और पारंपरिक उट्टि उत्सव आयोजित होते हैं, जिससे भक्त आनंदमयी और भक्तिपूर्ण वातावरण में एकत्रित होते हैं।'
+  },
+  'దర్బార్ ను మార్గశిర బహుళ పాడ్యమి నాడు రాత్రి సమయం లో నిర్వహిస్తారు. సంగీత కచేరీలు మరియు నృత్య ప్రదర్శనల తో దర్బార్ చాలా బాగా జరుగుతుంది.': {
+    te: 'దర్బార్ ను మార్గశిర బహుళ పాడ్యమి నాడు రాత్రి సమయం లో నిర్వహిస్తారు. సంగీత కచేరీలు మరియు నృత్య ప్రదర్శనల తో దర్బార్ చాలా బాగా జరుగుతుంది.',
+    en: 'The Darbar is held on the night of Margashira Bahula Padyami, marking the grand conclusion of the Jayanti celebrations. The event features musical concerts and dance performances, making it a memorable cultural and devotional gathering for devotees.',
+    hi: 'दरबार मार्गशीर्ष बहुल प्रतिपदा की रात्रि में आयोजित होता है, जो जयंती उत्सवों के भव्य समापन का प्रतीक है। इस कार्यक्रम में संगीत और नृत्य प्रस्तुतियाँ होती हैं, जिससे यह भक्तों के लिए स्मरणीय सांस्कृतिक और आध्यात्मिक समारोह बनता है।'
   },
   '2025 శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం లోని ముఖ్య ఘట్టాలు': {
     te: '2025 శ్రీ మాణిక్ ప్రభు జయంతి ఉత్సవం లోని ముఖ్య ఘట్టాలు',
@@ -193,6 +228,11 @@ export const translations: Record<string, Record<AppLanguage, string>> = {
     te: 'మానస పూజ',
     en: 'Manasa Puja',
     hi: 'मानस पूजा'
+  },
+  'మానస పూజ ను ప్రతి మాసం లో రెండవ శుక్రవారం నాడు ప్రభు నగర్(నవాబ్ పేట) లో నిర్వహిస్తారు. ఈ పూజ లో రాకమచర్ల భజనలు చేస్తారు.': {
+    te: 'మానస పూజ ను ప్రతి మాసం లో రెండవ శుక్రవారం నాడు ప్రభు నగర్(నవాబ్ పేట) లో నిర్వహిస్తారు. ఈ పూజ లో రాకమచర్ల భజనలు చేస్తారు.',
+    en: 'The Manasa Pooja is performed on the second Friday of every month at Prabhu Nagar (Nawabpet). As part of the worship, devotees sing traditional Rakamacharla Bhajans with great devotion.',
+    hi: 'मानस पूजा प्रत्येक महीने के दूसरे शुक्रवार को प्रभु नगर (नवाबपेट) में आयोजित की जाती है। पूजा के अंतर्गत भक्त अत्यंत भक्ति भाव से पारंपरिक राकमाचरला भजन गाते हैं।'
   },
   'ప్రతి మాసం రెండవ శుక్రవారం': {
     te: 'ప్రతి మాసం రెండవ శుక్రవారం',
