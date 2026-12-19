@@ -126,6 +126,7 @@ export class TranslateDirective implements OnInit, OnDestroy {
     if (
       !originalText
       || !parentElement
+      || parentElement.closest('[data-no-translate]')
       || ['SCRIPT', 'STYLE', 'OPTION', 'SELECT', 'TEXTAREA'].includes(parentElement.tagName)
       || this.textItems.has(textNode)
     ) {
