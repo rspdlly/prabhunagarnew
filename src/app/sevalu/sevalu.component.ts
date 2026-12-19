@@ -48,6 +48,22 @@ export class SevaluComponent implements OnInit, OnDestroy {
     this.firestore = getFirestore(app);
   }
 
+  get badamiPlaceName(): string {
+    return this.languageService.currentLanguage === 'te'
+      ? 'బాదామి'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'बादामी'
+        : 'Badami';
+  }
+
+  get ettipotalaPlaceName(): string {
+    return this.languageService.currentLanguage === 'te'
+      ? 'ఎత్తిపోతల'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'एत्तिपोतल'
+        : 'Ettipotala';
+  }
+
   get submitCommentLabel(): string {
     if (this.isSubmitting) {
       return this.languageService.currentLanguage === 'en'
