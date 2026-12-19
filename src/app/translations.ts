@@ -131,8 +131,18 @@ export const translations: Record<string, Record<AppLanguage, string>> = {
   },
   'వెంకమ్మ దేవి ఆరాధన': {
     te: 'వెంకమ్మ దేవి ఆరాధన',
-    en: 'Venkamma Devi Worship',
+    en: 'Venkamma Devi Aaradhana',
     hi: 'वेंकम्मा देवी आराधना'
+  },
+  'వెంకమ్మ దేవి (మధుమతి శ్యామల) మాణిక్ ప్రభువుల మహభక్తురాలు. ఆమె అచంచల భక్తి తో ప్రభువులో ఐక్యం అయ్యారు. ఆ పర్వదినమును వెంకమ్మ దేవి ఆరాధన గా జరుపుకుంటాం.': {
+    te: 'వెంకమ్మ దేవి (మధుమతి శ్యామల) మాణిక్ ప్రభువుల మహభక్తురాలు. ఆమె అచంచల భక్తి తో ప్రభువులో ఐక్యం అయ్యారు. ఆ పర్వదినమును వెంకమ్మ దేవి ఆరాధన గా జరుపుకుంటాం.',
+    en: 'Venkamma Devi (Madhumati Shyamala) was a great devotee of Sri Manik Prabhu. Through her unwavering devotion, she attained oneness with the Divine Lord. This auspicious day is celebrated as Venkamma Devi Aaradhana.',
+    hi: 'वेंकम्मा देवी (मधुमति श्यामला) श्री माणिक प्रभु की महान भक्त थीं। अपनी अटूट भक्ति से वे दिव्य प्रभु में एक हो गईं। इस शुभ दिवस को वेंकम्मा देवी आराधना के रूप में मनाया जाता है।'
+  },
+  'వెంకమ్మ దేవి ఆరాధనను శ్రావణ బహుళ త్రయోదశి నాడు నిర్వహిస్తారు. ఈ ఉత్సవం లో అభిషేకం, సామూహిక కుంకుమార్చన కార్యక్రమమును నిర్వహిస్తారు, తర్వాత ఓడిబియ్యము సమర్పిస్తారు. మహామంగళహరతి, వెంకమ్మ పంచపది ఆలపిస్తారు. మహాప్రసాద స్వీకరణ తో ఉత్సవం ముగుస్తుంది.': {
+    te: 'వెంకమ్మ దేవి ఆరాధనను శ్రావణ బహుళ త్రయోదశి నాడు నిర్వహిస్తారు. ఈ ఉత్సవం లో అభిషేకం, సామూహిక కుంకుమార్చన కార్యక్రమమును నిర్వహిస్తారు, తర్వాత ఓడిబియ్యము సమర్పిస్తారు. మహామంగళహరతి, వెంకమ్మ పంచపది ఆలపిస్తారు. మహాప్రసాద స్వీకరణ తో ఉత్సవం ముగుస్తుంది.',
+    en: 'Venkamma Devi Aaradhana is observed on Shravana Bahula Trayodashi. The celebrations include the sacred Abhishekam and a mass Kumkumarchana performed by devotees. This is followed by the offering of Odi Biyyam (traditional ceremonial offerings). The rituals continue with Maha Mangala Harathi and the devotional singing of Venkamma Panchapadi. The celebrations conclude with the distribution and sharing of Maha Prasadam among the devotees.',
+    hi: 'वेंकम्मा देवी आराधना श्रावण बहुल त्रयोदशी के दिन मनाई जाती है। इस उत्सव में पवित्र अभिषेक और भक्तों द्वारा सामूहिक कुमकुमार्चना आयोजित की जाती है। इसके बाद ओडिबिय्यमु (पारंपरिक अनुष्ठानिक भेंट) अर्पित किया जाता है। कार्यक्रम में महा मंगलहरति और वेंकम्मा पंचपदी का भक्ति भाव से गायन होता है। अंत में भक्तों में महाप्रसाद बांटकर उत्सव का समापन किया जाता है।'
   },
   'శ్రావణ బహుళ త్రయోదశి': {
     te: 'శ్రావణ బహుళ త్రయోదశి',
