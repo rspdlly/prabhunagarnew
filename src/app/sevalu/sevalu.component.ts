@@ -64,6 +64,14 @@ export class SevaluComponent implements OnInit, OnDestroy {
         : 'Ettipotala';
   }
 
+  get yanagondiPlaceName(): string {
+    return this.languageService.currentLanguage === 'te'
+      ? 'యానగొంది'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'यानगोंडी'
+        : 'Yanagondi';
+  }
+
   get submitCommentLabel(): string {
     if (this.isSubmitting) {
       return this.languageService.currentLanguage === 'en'

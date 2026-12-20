@@ -283,6 +283,7 @@ export const translations: Record<string, Record<AppLanguage, string>> = {
   'సన్నుతి': { te: 'సన్నుతి', en: 'Sannuthi', hi: 'सन्नути' },
   'మహూర్గడ్': { te: 'మహూర్గడ్', en: 'Mahurgad', hi: 'महुरगढ़' },
   'ఎత్తిపోతల': { te: 'ఎత్తిపోతల', en: 'Ettipotala', hi: 'एत्तिपोतल' },
+  'యానగొంది': { te: 'యానగొంది', en: 'Yanagondi', hi: 'यानगोंडी' },
   'కురవపురం': { te: 'కురవపురం', en: 'Kuravapuram', hi: 'कुरवापुरम' },
   'దామగుండం': { te: 'దామగుండం', en: 'Damagundam', hi: 'दामागुंडम' },
   'ఉమామహేశ్వరం': { te: 'ఉమామహేశ్వరం', en: 'Umamaheswaram', hi: 'उमा महेश्वरम' },
