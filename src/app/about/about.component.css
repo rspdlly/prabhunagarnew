@@ -51,6 +51,26 @@
   line-height: 1.4;
 }
 
+.location-map-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: #7b321b;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(123, 50, 27, 0.22);
+}
+
+.location-map-link:hover,
+.location-map-link:focus-visible {
+  background: #572214;
+  color: #fff;
+}
+
 .location-map-frame iframe {
   display: block;
   width: 100%;

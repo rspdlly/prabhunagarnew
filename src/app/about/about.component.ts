@@ -10,6 +10,54 @@ import { LanguageService } from '../language.service';
 export class AboutComponent {
   constructor(readonly languageService: LanguageService) {}
 
+  get locationTitle(): string {
+    return this.languageService.currentLanguage === 'en'
+      ? 'Sri Manik Prabhu Temple, Prabhunagar'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'श्री माणिक प्रभु मंदिर, प्रभुनगर'
+        : 'శ్రీ మాణిక్ ప్రభు మందిరం, ప్రభునగర్';
+  }
+
+  get locationVillage(): string {
+    return this.languageService.currentLanguage === 'en'
+      ? 'Prabhunagar (Nawabpet)'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'प्रभुनगर (नवाबपेट)'
+        : 'ప్రభునగర్ (నవాబ్‌పేట్)';
+  }
+
+  get locationDistrict(): string {
+    return this.languageService.currentLanguage === 'en'
+      ? 'Vikarabad District'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'विकाराबाद जिला'
+        : 'వికారాబాద్ జిల్లా';
+  }
+
+  get locationState(): string {
+    return this.languageService.currentLanguage === 'en'
+      ? 'Telangana'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'तेलंगाना'
+        : 'తెలంగాణ';
+  }
+
+  get locationMapTitle(): string {
+    return this.languageService.currentLanguage === 'en'
+      ? 'Map of Sri Manik Prabhu Temple, Prabhunagar'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'श्री माणिक प्रभु मंदिर, प्रभुनगर का मानचित्र'
+        : 'శ్రీ మాణిక్ ప్రభు మందిరం, ప్రభునగర్ మ్యాప్';
+  }
+
+  get openInMapsLabel(): string {
+    return this.languageService.currentLanguage === 'en'
+      ? 'Open in Google Maps'
+      : this.languageService.currentLanguage === 'hi'
+        ? 'Google Maps में खोलें'
+        : 'Google Mapsలో తెరవండి';
+  }
+
   get introductionTitle(): string {
     return this.languageService.currentLanguage === 'en'
       ? 'Sri Manik Prabhu Temple – Prabhunagar (Nawabpet)'

@@ -35,21 +35,28 @@
   <section class="location-map-section" aria-labelledby="location-map-title">
     <div class="location-map-content">
       <div class="location-map-place">
-        <h2 id="location-map-title">శ్రీ మాణిక్ ప్రభు మందిరం, ప్రభునగర్</h2>
+        <h2 id="location-map-title">{{ locationTitle }}</h2>
         <div class="location-map-frame">
           <iframe
             src="https://maps.google.com/maps?q=17.4278264,77.9627358&amp;z=13&amp;output=embed"
-            title="శ్రీ మాణిక్ ప్రభు మందిరం, ప్రభునగర్ మ్యాప్"
+            [title]="locationMapTitle"
             loading="lazy"
             referrerpolicy="strict-origin-when-cross-origin"
             allowfullscreen>
           </iframe>
         </div>
       </div>
-      <div class="location-map-details" data-no-translate>
-        <p class="location-map-address">ప్రభునగర్</p>
-        <p class="location-map-address">వికారాబాద్ జిల్లా</p>
-        <p class="location-map-address">తెలంగాణ</p>
+      <div class="location-map-details">
+        <p class="location-map-address">{{ locationVillage }}</p>
+        <p class="location-map-address">{{ locationDistrict }}</p>
+        <p class="location-map-address">{{ locationState }}</p>
+        <a
+          class="location-map-link"
+          href="https://maps.app.goo.gl/CXhDJeb68bXyumt79?g_st=aw"
+          target="_blank"
+          rel="noopener noreferrer">
+          {{ openInMapsLabel }}
+        </a>
       </div>
     </div>
   </section>
