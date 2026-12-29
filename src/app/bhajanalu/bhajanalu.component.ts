@@ -7,5 +7,8 @@ import { Component } from '@angular/core';
     standalone: false
 })
 export class BhajanaluComponent {
-
+    openPdf(pdfUrl: string): void {
+        const pdfUrlWithViewer = `${pdfUrl}#toolbar=1&navpanes=0&scrollbar=1&view=FitH`;
+        window.location.assign(pdfUrlWithViewer);
+    }
 }
